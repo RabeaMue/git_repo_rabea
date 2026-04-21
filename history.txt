@@ -1,0 +1,261 @@
+Tue Apr 21 09:33:11 AM CEST 2026
+Tue Apr 21 09:34:30 AM CEST 2026
+    1  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+    2  lsb_release -a
+    3  sudo apt install gnome-shell-extension-manager
+    4  sudo apt install parcellite
+    5  sudo apt update
+    6  sudo apt full-upgrade
+    7  reboot
+    8  wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+    9  sudo apt install ./google-chrome-stable_current_amd64.deb
+   10  chmod 644 google-chrome-stable_current_amd64.deb
+   11  sudo apt install ./google-chrome-stable_current_amd64.deb
+   12  git
+   13  sudo apt install git
+   14  git
+   15  git clone git@github.com:RabeaMue/Second_Brain.git
+   16  ssh-keygen -t ed25519 -C "rabea.m@live.de"
+   17  cd ~/.ssh/
+   18  ls
+   19  mv id_ed25519 github
+   20  mv id_ed25519.pub github.pub
+   21  ls
+   22  cat github.pub 
+   23  git clone git@github.com:RabeaMue/Second_Brain.git
+   24  cd
+   25  ls
+   26  ls ~/.ssh/
+   27  mv ~/.ssh/Second_Brain/ ~
+   28  ls
+   29  chmod +x Downloads/Obsidian-1.9.14.AppImage
+   30  cd Downloads/
+   31  ./Obsidian-1.9.14.AppImage 
+   32  sudo apt install libfuse2
+   33  ./Obsidian-1.9.14.AppImage 
+   34  sudo apt install ./obsidian_1.9.14_amd64.deb
+   35  cd
+   36  sudo apt update
+   37  sudo apt install zsh
+   38  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+   39  sudo apt install curl
+   40  sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+   41  zsh
+   42  ls
+   43  zsh
+   44  source ~/.zshrc
+   45  zsh
+   46  echo $SHELL
+   47  zsh
+   48  ls
+   49  ls -l
+   50  ls -a
+   51  cd Desktop
+   52  pwd
+   53  ls
+   54  cd rabea
+   55  cd ..
+   56  cd /home/rabea/Desktop/
+   57  mkdir my_git_repo
+   58  ls
+   59  cd my_git_repo/
+   60  ls
+   61  ls -a
+   62  pwd
+   63  git config --global user.name "Rabea Müller"
+   64  git config --global user. "muellerr@zbmed.de"
+   65  git config --global user.name "Rabea Müller"
+   66  git init
+   67  git status
+   68  ls -l
+   69  ls --help
+   70  cd 
+   71  cd -
+   72  cd ..
+   73  cd -
+   74  git status
+   75  git config --global init.defaultBranch main
+   76  git status
+   77  git branch -m main
+   78  git status
+   79  ls -a
+   80  touch README.md
+   81  ls
+   82  cat README.md 
+   83  nano README.md 
+   84  cat README.md 
+   85  git status
+   86  git add README.md 
+   87  git status
+   88  git commit -m "Add README.md file"
+   89  git status
+   90  ls
+   91  nano README.md 
+   92  git status
+   93  git diff
+   94  git add README.md 
+   95  git commit -m "Add date"
+   96  git log
+   97  git log --oneline
+   98  git status
+   99  ls -a
+  100  ssh-keygen -t ed25519 -C "muellerr@zbmed.de"
+  101  cat ~/.ssh/id_ed25519.pub 
+  102  git remote add origin git@github.com:RabeaMue/my_git_repo.git
+  103  git push -u origin main
+  104  cat README.md 
+  105  git pull
+  106  cat README.md 
+  107  mv * ~/work/training/workshops/2025-11-13-RDMT4NFDI_Git_Intro/
+  108  ls
+  109  ls -a
+  110  mv .git ~/work/training/workshops/2025-11-13-RDMT4NFDI_Git_Intro/
+  111  ls -a
+  112  cd
+  113  rm -r Desktop/my_git_repo/
+  114  ls
+  115  zsh
+  116  ls -a advanced_git/
+  117  cd advanced_git/
+  118  ll
+  119  rm .git
+  120  rm -r .git
+  121  ll
+  122  ls .reuse/
+  123  zsh
+  124  cat ~/.ssh/gitlab.pub 
+  125  zsh
+  126  ll
+  127  ls .gitignore 
+  128  cat .gitignore 
+  129  zsh
+  130  cd Desktop/shell-lesson/
+  131  emacs mein_bash_skript.sh
+  132  ls
+  133  mkdir mein_git_repo_rabea
+  134  ls
+  135  mv mein_bash_skript.sh mein_git_repo_rabea/
+  136  cd mein_git_repo_rabea/
+  137  ls
+  138  git config --global user.name "Rabea Müller"
+  139  ls
+  140  git config --global user.name "Rabea Müller"
+  141  git config --global user.email "muellerr@zbmed.de"
+  142  git init
+  143  ls -a
+  144  git status
+  145  git config --global init.defaultBranch main
+  146  git branch -m main
+  147  git status
+  148  git add mein_bash_skript.sh 
+  149  git status
+  150  git commit -m "Add bash skript"
+  151  git log
+  152  git status
+  153  ls
+  154  nano README.md
+  155  ls
+  156  git status
+  157  git add README.md 
+  158  git commit -m "Add README.md"
+  159  nano README.md
+  160  ls
+  161  git log
+  162  git log --oneline
+  163  mkdir Modul_4
+  164  git status
+  165  cd Modul_4/
+  166  touch .gitkeep
+  167  ls
+  168  ls -a
+  169  cd ..
+  170  git status
+  171  git add .
+  172  git status
+  173  git commit -m "Add Modul_4 directory"
+  174  ssh-keygen -t rsa -b 4096 -C "muellerr@zbmed.de"
+  175  cat ~/.ssh/id_rsa.pub
+  176  git remote add origin git@github.com:RabeaMue/mein_git_repo_rabea.git
+  177  git push -u origin main
+  178  cat .git/config 
+  179  cat README.md 
+  180  git pull
+  181  cat README.md 
+  182  cd Desktop/shell-lesson/mein_git_repo_rabea/
+  183  ls
+  184  cd
+  185  zsh
+  186  cd Desktop/shell-lesson/
+  187  ls
+  188  nano run.sh
+  189  ls
+  190  cd Desktop/shell-lesson/
+  191  ls
+  192  wc -l --total=never *.tsv
+  193  wc -l *.tsv
+  194  mkdir git_repo_rabea
+  195  ls
+  196  mv run.sh git_repo_rabea/
+  197  cd git_repo_rabea/
+  198  ls
+  199  git config --global user.name "Rabea Müller"
+  200  git config --global user.email "muellerr@zbmed.de"
+  201  git init
+  202  git branch -m main
+  203  git status
+  204  ls -a
+  205  ls --help
+  206  ls -a
+  207  cd ..
+  208  ls .
+  209  ls -a
+  210  cd git_repo_rabea/
+  211  ls -a
+  212  ls .git
+  213  git status
+  214  git add run.sh
+  215  git status
+  216  git commit -m "Initial commit"
+  217  git status
+  218  ls
+  219  nano README.md
+  220  ls
+  221  git status
+  222  touch dummy.md
+  223  git status
+  224  git add .
+  225  git status
+  226  git commit -m "Add README.md + dummy.md"
+  227  history > history.txt
+  228  pwd
+  229  cd Desktop
+  230  pwd
+  231  cd
+  232  cat ~/.bashrc 
+  233  cd Desktop/
+  234  cd
+  235  cd Desktop/
+  236  cd shell-lesson/
+  237  cd /home/rabea
+  238  cd Desktop/shell-lesson/git_repo_rabea/
+  239  cd
+  240  pwd
+  241  cd Desktop/
+  242  pwd
+  243  cd
+  244  cd Desktop/
+  245  cd shell-lesson/git_repo_rabea/
+  246  ls
+  247  history
+  248  ls
+  249  date
+  250  cat history.txt 
+  251  date >> history.txt 
+  252  tail history.txt 
+  253  date > history.txt 
+  254  cat history.txt 
+  255  date >> history.txt 
+  256  cat history.txt 
+  257  echo "date"
+  258  date 
+  259  history >> history.txt 
